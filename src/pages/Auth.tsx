@@ -303,7 +303,7 @@ export default function Auth() {
           >
             <div className="absolute inset-0 bg-primary/20 mix-blend-multiply z-10"></div>
             <img
-              src="https://quangphunongnghiepnuilua.com/wp-content/uploads/2025/06/2.jpg"
+              src="https://png.pngtree.com/background/20230519/original/pngtree-all-the-green-vegetables-on-the-table-picture-image_2656422.jpg"
               alt="Organic Food"
               className="w-full h-full object-cover"
             />
